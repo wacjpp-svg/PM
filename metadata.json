@@ -1,0 +1,5 @@
+{
+  "name": "剧本速听转换器 v3.0",
+  "description": "专业的剧本角色转换工具，支持TXT、DOCX、PDF格式，iOS原生风格设计，提供智能人名分析与批量替换功能。",
+  "requestFramePermissions": []
+}
